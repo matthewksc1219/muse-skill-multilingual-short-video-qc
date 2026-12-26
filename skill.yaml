@@ -1,0 +1,5 @@
+name: multilingual_short_video_qc
+title: 多語言短片驗收 Multilingual Short Video QC
+description: 多語言短片逐句驗證旁白語言、讀音口音語速、字幕、影音同步、畫面穩定同平台安全區。
+category: Media
+include_in_prompt: true
